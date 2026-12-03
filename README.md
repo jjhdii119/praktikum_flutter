@@ -19,8 +19,7 @@ samples, guidance on mobile development, and a full API reference.
 
 ### Tampilan Aplikasi (Farm House Lembang)
 ![Tampilan Detail Tempat Wisata]
-img width="1600" height="845" alt="WhatsApp Image 2026-12-03 at 21 35 47" src="https://github.com/user-attachments/assets/07a9f050-7bd8-4be6-9bcc-2d149eff86ea" />
-
+<img width="1600" height="846" alt="WhatsApp Image 2026-12-03 at 21 35 33" src="https://github.com/user-attachments/assets/e7d89bd2-98bf-4113-8997-5fa3618db599" />
 ### Implementasi Kode (`lib/main.dart`)
 ![Kode Flutter di VS Code]
 <img width="1600" height="846" alt="WhatsApp Image 2026-12-03 at 21 35 33" src="https://github.com/user-attachments/assets/668f2d67-3fb5-43a7-8dbe-322ce10865a5" />
